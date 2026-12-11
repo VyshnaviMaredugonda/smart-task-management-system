@@ -1,0 +1,6 @@
+Flask
+Flask-WTF
+Flask-Mail
+bcrypt
+python-dotenv
+cryptography
